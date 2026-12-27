@@ -7,7 +7,7 @@ Various ML Algos for Image Generation
 * Autoencoders
 * Variational Autoencoders (VAE)
 * Generative Adversarial Networks (GAN)
-* TODO- Denoising Diffusion Probabilistic Models (DDPM)
+* Denoising Diffusion Probabilistic Models (DDPM — in `ddpm.ipynb`)
 
 
 ## Results
@@ -42,4 +42,18 @@ Various ML Algos for Image Generation
 | MNIST | CIFAR 10 with DCGAN | CelebA with DCGAN |
 |------|------|------|
 |![MNIST GAN gif](https://github.com/varunm18/image-generation-ai/blob/main/gen_images/mnist_gan/training.gif)|![CIFAR 10 GAN gif](https://github.com/varunm18/image-generation-ai/blob/main/gen_images/cifar_gan/training.gif)|![CelebA GAN gif](https://github.com/varunm18/image-generation-ai/blob/main/gen_images/celeba_gan/training.gif)|
+
+### DDPM
+
+#### Samples
+
+| MNIST | CIFAR 10 |
+|------|------|
+|![MNIST DDPM samples](gen_images/mnist_ddpm/timestep_0000.png)|![CIFAR 10 DDPM samples](gen_images/cifar_ddpm_test/timestep_0000.png)|
+
+#### Denoising process
+
+| MNIST | CIFAR 10 |
+|------|------|
+|![MNIST DDPM gif](gen_images/mnist_ddpm/samples.gif)|![CIFAR 10 DDPM gif](gen_images/cifar_ddpm_test/samples.gif)|
 

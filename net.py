@@ -26,10 +26,12 @@ def plot_losses(losses, window=1, label="Loss", ax=None):
     return fig, ax
 
 
-def gif_from_images(images_dir, save_dir, fps=10, file_name="training"):
+def gif_from_images(images_dir, save_dir, fps=10, file_name="training", reverse=False):
     images = []
 
-    files = sorted([f for f in os.listdir(images_dir) if f.endswith(".png")])
+    files = sorted(
+        [f for f in os.listdir(images_dir) if f.endswith(".png")], reverse=reverse
+    )
 
     for file in files:
         img_path = os.path.join(images_dir, file)
@@ -357,3 +359,4 @@ class DCGAN(GAN):
 
     def get_z(self, batch_size):
         return torch.randn(batch_size, self.latent_dim, 1, 1).to(self.device)
+
