@@ -45,6 +45,11 @@ Various ML Algos for Image Generation
 
 ### DDPM
 
+#### Info
+* Cosine beta schedule
+* EMA weights
+* Trained in colab with Pytorch AMP
+
 #### Samples
 
 | MNIST | CIFAR 10 |
