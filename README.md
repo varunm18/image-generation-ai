@@ -7,7 +7,8 @@ Various ML Algos for Image Generation
 * Autoencoders
 * Variational Autoencoders (VAE)
 * Generative Adversarial Networks (GAN)
-* Denoising Diffusion Probabilistic Models (DDPM — in `ddpm.ipynb`)
+* Denoising Diffusion Probabilistic Models (`ddpm.ipynb`)
+* Flow Matching with Classifier-Free Guidance (`flow_matching_cfg.ipynb`)
 
 
 ## Results
@@ -54,11 +55,29 @@ Various ML Algos for Image Generation
 
 | MNIST | CIFAR 10 |
 |------|------|
-|![MNIST DDPM samples](gen_images/mnist_ddpm/timestep_0000.png)|![CIFAR 10 DDPM samples](gen_images/cifar_ddpm_test/timestep_0000.png)|
+|![MNIST DDPM samples](gen_images/mnist_ddpm/timestep_0000.png)|![CIFAR 10 DDPM samples](gen_images/cifar_ddpm/timestep_0000.png)|
 
 #### Denoising process
 
 | MNIST | CIFAR 10 |
 |------|------|
-|![MNIST DDPM gif](gen_images/mnist_ddpm/samples.gif)|![CIFAR 10 DDPM gif](gen_images/cifar_ddpm_test/samples.gif)|
+|![MNIST DDPM gif](gen_images/mnist_ddpm/samples.gif)|![CIFAR 10 DDPM gif](gen_images/cifar_ddpm/samples.gif)|
+
+### Flow Matching (with CFG)
+
+#### Info
+* Classifier-Free Guidance (10% label dropout)
+* EMA weights with warmup and PyTorch AMP
+
+#### Samples
+
+| MNIST | CIFAR 10 |
+|------|------|
+|![MNIST Flow Matching samples](gen_images/mnist_fm_cfg/step_0050.png)|![CIFAR 10 Flow Matching samples](gen_images/cifar_fm_cfg/step_0050.png)|
+
+#### Denoising process
+
+| MNIST | CIFAR 10 |
+|------|------|
+|![MNIST Flow Matching gif](gen_images/mnist_fm_cfg/samples.gif)|![CIFAR 10 Flow Matching gif](gen_images/cifar_fm_cfg/samples.gif)|
 
